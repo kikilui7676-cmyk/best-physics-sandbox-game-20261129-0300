@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>CRASHYARD — Build it. Break it. Beat the gap.</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" width="1280" height="800" aria-label="CRASHYARD physics sandbox: build beams, planks, balls and wrecking balls, then run the simulation and bridge the gap"></canvas>
+  <p id="help">Build with the toolbar, then press <b>Run</b>. <b>Space</b> run/pause · <b>Q</b> quake · <b>T</b> test bridge · <b>C</b> clear · <b>1–9</b> tools · Drag beams, planks and ropes to size them.</p>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
